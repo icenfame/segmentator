@@ -1,0 +1,6 @@
+{
+    "input_image": "./data/test_case0_0.png",
+    "next_frame": "./data/test_case0_1.png",
+    "expected_bbox": [1560, 695, 2732, 2523],
+    "tolerance_iou_percentage": 5
+}
